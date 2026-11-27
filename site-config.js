@@ -65,7 +65,7 @@ const SITE_CONFIG = {
     eyebrow: "South Africa's Industrial Equipment Specialists", 
     line1:   "MAKE THINGS EASY.",
     line2:   "easysmith.",
-    sub:     "Easysmith supplies world-class industrial equipment across South Africa — made to order.",
+    sub:     "Easysmith supplies world-class industrial equipment across South Africa.",
   },
 
   // These are the ONLY stats that don't come from product data — things like
@@ -80,10 +80,10 @@ const SITE_CONFIG = {
   // lineStatsStripHTML() instead, right above that line's section, where
   // they have a specific product in view to describe.
   companyStats: [
-    { num: "ISO 9001:2015", lbl: "Certified Suppliers" },
+    { num: "ISO 9001",      lbl: "Certified Suppliers" },
     { num: "Nationwide",    lbl: "Delivery Coverage"  },
     { num: "SANS / OHS",    lbl: "Compliant"          },
-    { num: "MTO",           lbl: "Make to Order"      },
+    { num: "Standard",      lbl: "Imported Models"    },
   ],
 
   // Curated, not auto-derived from product copy — an "industry" isn't a
@@ -106,13 +106,13 @@ const SITE_CONFIG = {
   ],
 
   trustBadges: [
-    { icon: "ti-certificate",    label: "ISO 9001:2015 certified suppliers" },
+    { icon: "ti-certificate",    label: "ISO 9001 certified suppliers"      },
     { icon: "ti-shield-check",   label: "CE Certified"                     },
     { icon: "ti-truck-delivery", label: "Nationwide Delivery"              },
-    { icon: "ti-zoom-check",     label: "EN 280/SANS 16368 Compliant"     },
+    { icon: "ti-zoom-check",     label: "EN 280 Compliant"                },
   ],
 
-  //footerBadges: ["ISO 9001:2015", "CE Certified", "SANS Compliant", "EN 280/SANS 16368"],
+  //footerBadges: ["ISO 9001", "CE Certified", "SANS Compliant", "EN 280"],
 
   enquiryTypes: [
     "Product / Quote Request",

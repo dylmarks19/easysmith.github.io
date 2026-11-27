@@ -331,10 +331,10 @@ const COMPACT_MEWPS_GUIDE = {
 
 // ── This line's own certifications ──────────────────────────────────────────
 const COMPACT_MEWPS_CERTIFICATIONS = [
-  { icon: "ti-certificate",  name: "ISO 9001:2015",     body: "Quality Management System — Consistent Product Quality on Every Unit Manufactured.",                  tagType: "green",  tagLabel: "Certified" },
+  { icon: "ti-certificate",  name: "ISO 9001",          body: "Quality Management System — Consistent Product Quality on Every Unit Manufactured.",                  tagType: "green",  tagLabel: "Certified" },
   { icon: "ti-shield-check", name: "CE Certified",      body: "European Conformity for the Machinery Directive — Structural and Electrical Safety Compliance.",       tagType: "green",  tagLabel: "Certified" },
   { icon: "ti-flag-3",       name: "SANS / OHS Act",    body: "Fully Compliant with South African National Standards and the Occupational Health & Safety Act.",      tagType: "green",  tagLabel: "Compliant" },
-  { icon: "ti-zoom-check",   name: "EN 280/SANS 16368", body: "European Standard for Mobile Elevating Work Platforms — Design, Safety and Testing Requirements.",    tagType: "green",  tagLabel: "Certified" },
+  { icon: "ti-zoom-check",   name: "EN 280",            body: "European Standard for Mobile Elevating Work Platforms — Design, Safety and Testing Requirements.",    tagType: "green",  tagLabel: "Certified" },
   { icon: "ti-leaf",         name: "RoHS Compliant",    body: "Restriction of Hazardous Substances in All Electrical and Electronic Components.",                    tagType: "green",  tagLabel: "Compliant" },
   { icon: "ti-test-pipe",    name: "Factory FAT",       body: "Every Unit Undergoes a Full Factory Acceptance Test Before Dispatch — 100% of Units, No Exceptions.", tagType: "orange", tagLabel: "Standard"  },
   { icon: "ti-book",         name: "Operator Manuals",  body: "Full Multilingual Operator and Maintenance Manuals Supplied with Every Machine.",                     tagType: "green",  tagLabel: "Included"  },
@@ -344,9 +344,9 @@ const COMPACT_MEWPS_CERTIFICATIONS = [
 const PRODUCT_LINE_COMPACT_MEWPS = {
   id: "compact-mewps",
   name: "Compact MEWPs",
-  tagline: "Compact Mobile Elevating Work Platforms (MEWPs) for safe, efficient work at height — aluminium and steel mast lifts, scissor lifts and material handling equipment, all made to order and CE certified.",
+  tagline: "Compact Mobile Elevating Work Platforms (MEWPs) for safe, efficient work at height — aluminium and steel mast lifts, scissor lifts and material handling equipment, CE certified.",
   icon: "ti-stairs-up",
-  cataloguePdf: "Easysmith_MEWPs_Brochure_updated.pdf",
+  cataloguePdf: "Easysmith_Compact_MEWPs_Brochure_Info.pdf",
   cataloguePdfLabel: "Compact MEWPs Catalogue",
   leadTimes: {
     standard: "8–10 weeks",

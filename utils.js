@@ -395,7 +395,7 @@ function defaultAccordionBodyHTML(cat, line = null) {
           <a class="btn btn-navy btn-sm" href="contact.html?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}"><i class="ti ti-file-invoice"></i> Enquire About This Range</a>
           <a class="btn btn-ghost btn-sm" href="${cataloguePdf}" download="${cataloguePdfLabel}.pdf"><i class="ti ti-file-download"></i> Download Catalogue PDF</a>
         </div>
-        <p style="font-size:11px;color:var(--text-faint);margin-top:10px;">Specifications shown. All units are made to order. Custom specifications available on request.</p>
+        <p style="font-size:11px;color:var(--text-faint);margin-top:10px;">Specifications shown. Custom specifications available on request.</p>
       </div>
       <div class="acc-img-side">
         ${images.length

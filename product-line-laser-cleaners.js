@@ -260,18 +260,17 @@ const LASER_CLEANERS_GUIDE = {
 };
 
 const LASER_CLEANERS_CERTIFICATIONS = [
-  { icon: "ti-shield-check", name: "TÜV CE Compliance", body: "Laser systems supplied with CE-focused safety and electrical documentation support.", tagType: "green", tagLabel: "Certified" },
+  { icon: "ti-shield-check", name: "CE Certified", body: "Laser systems supplied with CE-focused safety and electrical documentation support.", tagType: "green", tagLabel: "Certified" },
   { icon: "ti-certificate", name: "FDA Documentation", body: "Relevant quality and compliance documentation available for regulated and inspection-led applications.", tagType: "green", tagLabel: "Supported" },
-  { icon: "ti-zoom-check", name: "ETL / SGS Verification", body: "Third-party verification support for quality, safety and inspection requirements.", tagType: "green", tagLabel: "Verified" },
   { icon: "ti-book", name: "RoHS / ISO-aligned Docs", body: "Operational, quality and safety documentation supplied to support commissioning and compliance reviews.", tagType: "green", tagLabel: "Included" },
 ];
 
 const PRODUCT_LINE_LASER_CLEANERS = {
   id: "laser-cleaners",
   name: "Laser Cleaners",
-  tagline: "High-performance laser cleaning systems for surface preparation, paint removal and industrial maintenance — with CE, FDA, ETL and SGS-aligned documentation support.",
+  tagline: "High-performance laser cleaning systems for surface preparation, paint removal and industrial maintenance — with CE and FDA documentation support.",
   icon: "ti-sparkles",
-  cataloguePdf: "Easysmith_Laser_Cleaners_Brochure_updated.pdf",
+  cataloguePdf: "Easysmith_Laser_Cleaning_Brochure_Info.pdf",
   cataloguePdfLabel: "Laser Cleaners Catalogue",
   leadTimes: {
     standard: "8–10 weeks",

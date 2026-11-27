@@ -9,7 +9,7 @@ function footerHTML() {
       <div class="footer-brand">
         <div class="fl"><img src="easysmith-logo-2.png" alt="Easysmith" style="height:75px; width:auto; vertical-align:middle;"></div>
         <div class="ft">${C.company.name} ${C.company.legalSuffix}</div>
-        <p>South Africa's industrial equipment specialists. Made to order, delivered nationwide.</p>
+        <p>South Africa's industrial equipment specialists. Standard models, delivered nationwide.</p>
       </div>
       <div class="footer-col"><h4>Equipment</h4><ul>
         <li><a href="products.html">Featured Models</a></li>

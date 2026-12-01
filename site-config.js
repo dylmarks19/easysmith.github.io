@@ -58,7 +58,7 @@ const SITE_CONFIG = {
     email:    { id: "AW-18343974099", label: "", value: 1.0, currency: "ZAR" },
   },
 
-  cataloguePdf: "Easysmith_Handheld_Laser_Welding_Brochure_Info.pdf",
+  cataloguePdf: "Easysmith_Full_Catalogue_Brochure_Info_Priced.pdf",
   cataloguePdfLabel: "Easysmith — Full Product Catalogue",
 
   hero: {

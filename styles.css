@@ -105,6 +105,7 @@ nav {
 .mobile-menu a i { font-size:18px; color:var(--orange); width:24px; }
 .mobile-menu-ctas { display:flex; flex-direction:column; gap:10px; margin-top:20px; }
 .mobile-menu-ctas .btn { justify-content:center; padding:14px; font-size:13px; }
+.mobile-menu-ctas .btn-navy, .mobile-menu-ctas .btn-navy:hover { color:#fff; }
 
 /* ══════════════════════════════════════════════════════════════
    HERO

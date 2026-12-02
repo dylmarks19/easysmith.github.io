@@ -17,6 +17,7 @@ const PAGE_RENDER_FN_NAMES = {
   guide:           ['renderGuide'],
   certifications:  ['renderCertifications'],
   contact:         ['renderContact'],
+  resources:       ['renderResources'],
   // offering.html has no dynamic content of its own — nothing to render.
 };
 

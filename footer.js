@@ -14,6 +14,7 @@ function footerHTML() {
       <div class="footer-col"><h4>Equipment</h4><ul>
         <li><a href="products.html">Featured Models</a></li>
         <li><a href="products.html">Full Catalogue</a></li>
+        <li><a href="resources.html">Resources &amp; Downloads</a></li>
         <li><a href="guide.html">Selection Guide</a></li>
         <li><a href="contact.html">Custom / Bespoke</a></li>
       </ul></div>

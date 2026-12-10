@@ -106,7 +106,16 @@
   <div class="contact-grid">
     <div class="contact-info" id="contact-left"></div>
 
-    <form class="contact-form" id="enquiry-form">
+    <form class="contact-form" id="enquiry-form" method="post" target="enquiry-sink">
+      <!-- Spam honeypot: hidden from people, bots tend to fill it. The server drops any submission where it has a value. -->
+      <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+        <label for="fwebsite">Leave this field empty</label>
+        <input type="text" id="fwebsite" name="hp_check" tabindex="-1" autocomplete="off">
+      </div>
+      <!-- Time trap: set by render-contact.js when the form loads. -->
+      <input type="hidden" name="form_loaded_at" id="form-loaded-at" value="">
+      <!-- Tells the Apps Script which site origin to reply to. -->
+      <input type="hidden" name="origin" id="form-origin" value="">
       <div class="fgroup">
         <label class="flabel" for="enquiry-select">Enquiry Type</label>
         <select class="fselect" id="enquiry-select" name="enquiryType"></select>
@@ -148,12 +157,15 @@
       <div class="fgroup">
         <label class="flabel" for="fmessage">Message</label>
         <textarea class="ftarea" id="fmessage" name="message" rows="5" placeholder="Describe your requirements — model, quantity, delivery location, timeline, or any other details."></textarea>
+        <div class="field-hint" id="message-hint" style="font-size:12px;color:var(--text-muted);margin-top:6px;">Please add a short message, or choose a product category or model above.</div>
       </div>
 
       <button class="btn btn-orange" type="submit" id="form-submit-btn"><i class="ti ti-send"></i> Submit Enquiry</button>
       <div class="form-msg" id="form-success"><i class="ti ti-circle-check"></i> Thank you — we'll be in touch within 2 business days.</div>
       <div class="form-msg" id="form-error"></div>
     </form>
+    <!-- Hidden iframe that receives the Apps Script reply (avoids the browser's CORS block). -->
+    <iframe name="enquiry-sink" id="enquiry-sink" title="Enquiry submission response" aria-hidden="true" tabindex="-1" style="position:absolute;width:0;height:0;border:0;visibility:hidden;"></iframe>
   </div>
 
   <div id="lead-times-section"></div>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Enquiry relay</title>
+</head>
+<body>
+<!--
+  Internal helper for the enquiry form. The Google Apps Script backend loads this
+  page (on easysmith.co) inside the hidden iframe after each submission and passes
+  the result as ?r=<json>. Because this page is on the same site as contact.html,
+  it can hand the result to the contact page with postMessage. Visitors never see it.
+-->
+<script>
+(function () {
+  var result = { ok: false, code: 'error' };
+  try {
+    var raw = new URLSearchParams(window.location.search).get('r');
+    if (raw) result = JSON.parse(raw);
+  } catch (e) {}
+  var msg = { source: 'easysmith-enquiry', ok: result.ok === true, code: String(result.code || ''), missing: result.missing || [] };
+  // Walk up through the Apps Script frames to the contact page (same origin as this page).
+  var w = window;
+  for (var i = 0; i < 6 && w.parent && w.parent !== w; i++) {
+    w = w.parent;
+    try { w.postMessage(msg, window.location.origin); } catch (e) {}
+  }
+})();
+</script>
+</body>
+</html>

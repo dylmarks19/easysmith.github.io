@@ -37,7 +37,10 @@ const SITE_CONFIG = {
     fleet:    "Priority scheduling available",
   },
 
-  formspreeId: "xbdvqpyn",
+  // Enquiry form backend: Google Apps Script web app owned by dylan@easysmith.co (replaces Formspree).
+  // >>> PASTE THE APPS SCRIPT WEB APP URL BELOW (it ends in /exec). <<<
+  // While it still contains "PASTE_", the form shows "please email or WhatsApp us" instead of sending.
+  enquiryEndpoint: "https://script.google.com/macros/s/AKfycbzC0t-XWqV1f9D9ys-sIo2_keohVodcTACZtfcJpCHCPgUEFjLZqnv8zmaApH94sS_Mqw/exec",
   analyticsMeasurementId: "AW-18343974099",
 
   // Fired only at the moment of a real conversion (a successful enquiry

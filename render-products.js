@@ -118,7 +118,7 @@ function accordionItemHTML(line, cat) {
             <div class="acc-title-desc">${cat.shortDesc}</div>
           </div>
           <div class="acc-right">
-            <span class="acc-price"><i class="ti ti-tag" style="font-size:10px;margin-right:4px;"></i>${cat.price > 0 ? 'Priced from: ZAR ' + cat.price.toLocaleString() : 'Priced on enquiry'}</span>
+            <span class="acc-price"><i class="ti ti-tag" style="font-size:10px;margin-right:4px;"></i>${cat.price > 0 ? 'Priced from: ZAR ' + cat.price.toLocaleString() + ' excl. VAT' : 'Priced on enquiry'}</span>
             <span class="acc-arrow"><i class="ti ti-chevron-down"></i></span>
           </div>
         </div>

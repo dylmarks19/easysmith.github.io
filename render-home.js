@@ -102,7 +102,7 @@ function openCatModal(id) {
         ${cat.mobility ? `<div class="cat-modal-meta-item"><strong>Mobility</strong><span>${cat.mobility}</span></div>` : ''}
         ${cat.powerSource ? `<div class="cat-modal-meta-item"><strong>Power</strong><span>${cat.powerSource}</span></div>` : ''}
       </div>
-      ${cat.price > 0 ? `<div class="cat-modal-price"><i class="ti ti-tag" style="font-size:11px;margin-right:4px;"></i>Priced from: ZAR ${cat.price.toLocaleString()}</div>` : ''}
+      ${cat.price > 0 ? `<div class="cat-modal-price"><i class="ti ti-tag" style="font-size:11px;margin-right:4px;"></i>Priced from: ZAR ${cat.price.toLocaleString()} excl. VAT</div>` : ''}
 
       <div class="cat-modal-actions">
         <button class="btn btn-navy" type="button" onclick="goToCategory('${cat.id}')"><i class="ti ti-stack-2"></i> View Full Range</button>

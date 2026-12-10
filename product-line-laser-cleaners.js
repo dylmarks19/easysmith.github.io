@@ -12,7 +12,7 @@
 const LASER_CLEANERS_CATEGORIES = [
   {
     id: "laser-cw",
-    images: ["LCC.png", "LCC.2.png","LCC.mp4"],
+    images: ["LCC.webp", "LCC.2.png","LCC.mp4"],
     icon: "ti-sparkles",
     code: "LCC",
     price: 126600, // LCC-1500, lowest-priced model with confirmed pricing

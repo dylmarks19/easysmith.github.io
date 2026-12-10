@@ -22,7 +22,7 @@
 const COMPACT_MEWPS_CATEGORIES = [
   {
     id: "smp1", icon: "ti-building-arch", code: "SMP1", price: 93000,
-    image: ["SMP1.png", "SMP1.2.png", "SMP1.3.png", "SMP1.mp4"],
+    image: ["SMP1.png", "SMP1.2.webp", "SMP1.3.png", "SMP1.mp4"],
     title: "Single Mast — Swing Outrigger",
     shortDesc: "Aluminium single mast with swing outriggers. 1 person, push-around.",
     application: "Personnel Access", mobility: "Push-Around (Outriggers)",

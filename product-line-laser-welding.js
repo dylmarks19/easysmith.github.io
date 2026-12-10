@@ -35,7 +35,7 @@ const LASER_WELDING_CATEGORIES = [
   },
   {
     id: "laser-welding-standard",
-    images: ["LWS.png", "LWS.2.png", "LWS.mp4"],
+    images: ["LWS.webp", "LWS.2.webp", "LWS.mp4"],
     icon: "ti-flame",
     code: "LWS",
     price: 97900, // LWS-1500, lowest-priced model in this category
@@ -56,7 +56,7 @@ const LASER_WELDING_CATEGORIES = [
   },
   {
     id: "laser-welding-professional",
-    images: ["LWM.png", "LWM.2.png", "LWM.mp4"],
+    images: ["LWM.webp", "LWM.2.webp", "LWM.mp4"],
     icon: "ti-tool",
     code: "LWM",
     price: 118700, // LWM-1500, lowest-priced model in this category

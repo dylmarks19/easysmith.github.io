@@ -6,7 +6,10 @@ const SITE_CONFIG = {
     tagline:     "Make Things Easy",
     legalSuffix: "(Pty) Ltd",
     yearFounded: 2026,
-    // vatNumber: ""  // Uncomment and fill in when VAT registered
+    regNumber:   "2026/529625/07",   // CIPC company registration number (shown in the footer and privacy notice)
+    // >>> VAT: NOT YET CONFIRMED. Fill in ONE of these two lines and it appears in the footer automatically. <<<
+    // vatNumber: "4xxxxxxxxx",            // if VAT-registered
+    // vatStatus: "Not VAT-registered",    // if not VAT-registered
   },
 
   contact: {
@@ -25,7 +28,7 @@ const SITE_CONFIG = {
       }
     ],
     email:        "info@easysmith.co",
-    // address: "Pretoria, Gauteng, South Africa", // Uncomment to show an address
+    address: "Pretoria, Gauteng, South Africa",
     hoursWeekday: "Mon–Fri: 08:00 – 17:00",
     hoursSat:     "Saturday: 08:00 – 12:00",
     responseTime: "Response within 2 business days",

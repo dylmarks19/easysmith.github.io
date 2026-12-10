@@ -133,7 +133,7 @@ function guidePromptHTML() {
   return `
     <div class="guide-prompt">
       <div>
-        <h3>Uncertain about what would suit you best?</h3>
+        <h3 aria-level="2">Uncertain about what would suit you best?</h3>
         <p>Check out the selection guide and we'll match you to the right model.</p>
       </div>
       <a class="btn btn-orange" href="/guide"><i class="ti ti-compass"></i> Open Selection Guide</a>

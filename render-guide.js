@@ -80,7 +80,7 @@ function renderGuide() {
         <i class="ti ti-info-circle"></i>
         <h4>No selection guide available yet</h4>
         <p>Browse the full product range instead, or get in touch and we'll help you find the right fit.</p>
-        <a class="btn btn-orange" href="products.html"><i class="ti ti-stack-2"></i> Browse Products</a>
+        <a class="btn btn-orange" href="/products"><i class="ti ti-stack-2"></i> Browse Products</a>
       </div>`;
     return;
   }
@@ -335,7 +335,7 @@ function prefillGuideEnquiry(modelOrState) {
   if (model) params.set('model', model);
   if (message) params.set('message', message);
 
-  window.location.href = 'contact.html?' + params.toString();
+  window.location.href = '/contact?' + params.toString();
 }
 
 window.renderGuide = renderGuide;

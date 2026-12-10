@@ -106,7 +106,7 @@ function openCatModal(id) {
 
       <div class="cat-modal-actions">
         <button class="btn btn-navy" type="button" onclick="goToCategory('${cat.id}')"><i class="ti ti-stack-2"></i> View Full Range</button>
-        <a class="btn btn-outline-orange" href="contact.html?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}"><i class="ti ti-send"></i> Enquire</a>
+        <a class="btn btn-outline-orange" href="/contact?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}"><i class="ti ti-send"></i> Enquire</a>
       </div>
     </div>`;
 

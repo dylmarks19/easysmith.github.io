@@ -67,6 +67,12 @@ function fireAdsConversion(action = 'enquiry') {
   });
 }
 
+// True if a link's href points at the given site page, in either the clean form
+// ("/contact", "/contact?type=...", "/contact#x") or the old ".html" form.
+function ctaPageIs(href, page) {
+  return new RegExp('(^|/)' + page + '(\\.html)?([?#]|$)').test(href);
+}
+
 function bindAnalyticsInteractions() {
   if (window.__analyticsBound) return;
   window.__analyticsBound = true;
@@ -87,9 +93,9 @@ function bindAnalyticsInteractions() {
       fireAdsConversion('whatsapp');
     }
 
-    if (href.includes('contact.html')) trackEvent('click_cta', { target: 'contact' });
-    if (href.includes('products.html')) trackEvent('click_cta', { target: 'products' });
-    if (href.includes('guide.html')) trackEvent('click_cta', { target: 'guide' });
+    if (ctaPageIs(href, 'contact')) trackEvent('click_cta', { target: 'contact' });
+    if (ctaPageIs(href, 'products')) trackEvent('click_cta', { target: 'products' });
+    if (ctaPageIs(href, 'guide')) trackEvent('click_cta', { target: 'guide' });
   });
 }
 
@@ -130,7 +136,7 @@ function guidePromptHTML() {
         <h3>Uncertain about what would suit you best?</h3>
         <p>Check out the selection guide and we'll match you to the right model.</p>
       </div>
-      <a class="btn btn-orange" href="guide.html"><i class="ti ti-compass"></i> Open Selection Guide</a>
+      <a class="btn btn-orange" href="/guide"><i class="ti ti-compass"></i> Open Selection Guide</a>
     </div>`;
 }
 
@@ -392,7 +398,7 @@ function defaultAccordionBodyHTML(cat, line = null) {
           </table>
         </div>
         <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">
-          <a class="btn btn-navy btn-sm" href="contact.html?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}"><i class="ti ti-file-invoice"></i> Enquire About This Range</a>
+          <a class="btn btn-navy btn-sm" href="/contact?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}"><i class="ti ti-file-invoice"></i> Enquire About This Range</a>
           <a class="btn btn-ghost btn-sm" href="${cataloguePdf}" download="${cataloguePdfLabel}.pdf"><i class="ti ti-file-download"></i> Download Catalogue PDF</a>
         </div>
         <p style="font-size:11px;color:var(--text-faint);margin-top:10px;">Specifications shown. Custom specifications available on request.</p>
@@ -750,7 +756,7 @@ function fallbackCopy(text, onSuccess) {
  * opens/scrolls to the matching category itself (see render-products.js).
  */
 function goToCategory(id) {
-  window.location.href = 'products.html#' + id;
+  window.location.href = '/products#' + id;
 }
 
 /**

@@ -69,7 +69,7 @@ function resBrochuresHTML() {
   }
 
   if (!cards.length) {
-    return `<p class="res-empty">Brochures are being prepared. <a href="contact.html?type=${encodeURIComponent('Catalogue / Documentation Request')}">Request one</a> and we'll send it through.</p>`;
+    return `<p class="res-empty">Brochures are being prepared. <a href="/contact?type=${encodeURIComponent('Catalogue / Documentation Request')}">Request one</a> and we'll send it through.</p>`;
   }
   return `<div class="res-brochure-grid">${cards.join('')}</div>`;
 }
@@ -110,8 +110,8 @@ function resCategoryHTML(line, cat) {
       <div class="res-cat-head">
         <div class="res-cat-title"><span class="tag tag-navy">${cat.code}</span> ${cat.title}</div>
         <div class="res-cat-links">
-          <a href="products.html#${cat.id}">Specs &amp; models <i class="ti ti-arrow-right"></i></a>
-          <a href="contact.html?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}">Enquire <i class="ti ti-arrow-right"></i></a>
+          <a href="/products#${cat.id}">Specs &amp; models <i class="ti ti-arrow-right"></i></a>
+          <a href="/contact?category=${encodeURIComponent(cat.id)}&message=${encodeURIComponent('I am interested in the ' + cat.title + ' range. Please advise on suitability, pricing and lead time.')}">Enquire <i class="ti ti-arrow-right"></i></a>
         </div>
       </div>
       ${extras ? `<div class="res-doc-row">${extras}</div>` : ''}
@@ -132,7 +132,7 @@ function resLineBodyHTML(line) {
     <div class="res-line-docs">
       ${brochure}
       ${resExtraDocsHTML(line.resources, line.id)}
-      <a class="btn btn-ghost btn-sm" href="contact.html?${docsParams.toString()}"><i class="ti ti-certificate"></i> Request certificates</a>
+      <a class="btn btn-ghost btn-sm" href="/contact?${docsParams.toString()}"><i class="ti ti-certificate"></i> Request certificates</a>
     </div>
     ${line.categories.map(cat => resCategoryHTML(line, cat)).join('')}`;
 }

@@ -12,16 +12,16 @@ function footerHTML() {
         <p>South Africa's industrial equipment specialists. Standard models, delivered nationwide.</p>
       </div>
       <div class="footer-col"><h4>Equipment</h4><ul>
-        <li><a href="products.html">Featured Models</a></li>
-        <li><a href="products.html">Full Catalogue</a></li>
-        <li><a href="resources.html">Resources &amp; Downloads</a></li>
-        <li><a href="guide.html">Selection Guide</a></li>
-        <li><a href="contact.html">Custom / Bespoke</a></li>
+        <li><a href="/products">Featured Models</a></li>
+        <li><a href="/products">Full Catalogue</a></li>
+        <li><a href="/resources">Resources &amp; Downloads</a></li>
+        <li><a href="/guide">Selection Guide</a></li>
+        <li><a href="/contact">Custom / Bespoke</a></li>
       </ul></div>
       <div class="footer-col"><h4>Company</h4><ul>
-        <li><a href="offering.html">Our Offering</a></li>
-        <li><a href="certifications.html">Certifications</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="/offering">Our Offering</a></li>
+        <li><a href="/certifications">Certifications</a></li>
+        <li><a href="/contact">Contact Us</a></li>
       </ul></div>
       <div class="footer-col"><h4>Contact</h4><ul>
         ${C.contact.phones.map(p=>`<li><a href="tel:${p.display.replace(/\s/g,'')}">${p.display}</a> <span style="color:var(--text-muted);font-size:12px;">(${p.label})</span></li>`).join('')}

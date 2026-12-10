@@ -70,7 +70,7 @@ function requestDocumentation() {
     type: 'Catalogue / Documentation Request',
     message: 'I would like to request documentation (test reports, conformity declarations, operator manuals and CE documentation) for the following product(s): ',
   });
-  window.location.href = `contact.html?${params.toString()}`;
+  window.location.href = `/contact?${params.toString()}`;
 }
 
 window.renderCertifications = renderCertifications;
